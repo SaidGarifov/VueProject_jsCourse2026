@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    background: #f3f5fa;
+    color: #20243c;
+    font: 16px/1.5 "Segoe UI", sans-serif;
+}
+
+#app {
+    max-width: 680px;
+    margin: 6vh auto;
+    padding: 0 16px;
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 30px;
+}
+
+h1::before {
+    content: "✓";
+    background: #5345cf;
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    width: 36px;
+    border-radius: 10px;
+}
+
+nav, form, li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+nav {
+    gap: 24px;
+    border-bottom: 1px solid #dce0eb;
+}
+
+a {
+    text-decoration: none;
+    color: #606782;
+    font-weight: 600;
+    padding: 8px 0 12px;
+    border-bottom: 3px solid transparent;
+}
+
+nav span {
+    padding: 2px 7px;
+    border-radius: 12px;
+    background: #e6e9f2;
+    font-size: 13px;
+}
+
+.router-link-active, a:hover {
+    color: #5345cf;
+    border-color: currentColor;
+}
+
+.router-link-active span, button:hover {
+    background: #e2defe;
+}
+
+main {
+    margin-top: 24px;
+    padding: 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px #242b5810;
+}
+
+input, button {
+    font: inherit;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #cdd2e1;
+    outline-color: #5345cf;
+}
+
+button {
+    background: #f0efff;
+    color: #473abb;
+    border: 0;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+form button {
+    background: #5345cf;
+    color: white;
+}
+
+form button:hover {
+    background: #4034ad;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+
+form {
+    margin-bottom: 14px;
+}
+
+li {
+    justify-content: space-between;
+    padding: 14px 0;
+    overflow-wrap: anywhere;
+}
+
+li + li {
+    border-top: 1px solid #eceef5;
+}
+
+li button {
+    padding: 6px 12px;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.delete {
+    color: #b32639;
+    background: #fff0f2;
+}
+
+.delete:hover {
+    background: #ffdee3;
+}
+
+.completed span {
+    flex: 1;
+    text-decoration: line-through;
+    color: #666d80;
+}
+
+p {
+    color: #606782;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .completed { flex-wrap: wrap; justify-content: flex-start; }
+    .completed span { flex-basis: 100%; }
+}
+
+@media (max-width: 420px) {
+    main { padding: 12px; }
+    nav { gap: 14px; font-size: 14px; }
+    form { gap: 8px; }
+    input, button { padding: 9px; }
+}
