@@ -27,9 +27,7 @@ export const useTasksStore = defineStore('tasks', () => {
 
     try {
         const savedTasks = JSON.parse(localStorage.getItem('my-tasks'));
-        if (Array.isArray(savedTasks)) {
-            tasks.value = savedTasks.map(withRussianTitle);
-        } else if (savedTasks && Array.isArray(savedTasks.tasks) && Array.isArray(savedTasks.deletedIds)) {
+        if (savedTasks) {
             tasks.value = savedTasks.tasks;
             deletedIds.value = savedTasks.deletedIds;
         }
